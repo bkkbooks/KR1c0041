@@ -11167,6 +11167,7 @@ markers:
   - {type: punctuation, offset: 54547, content: ), id: KR1c0041_WYG_009-bkkpn4791}
   - {type: indent, offset: 54547, content: 　, id: KR1c0041_WYG_009-bkkind212}
   - {type: punctuation, offset: 54551, content: (, id: KR1c0041_WYG_009-bkkpn4792}
+  - {type: 'voice:problem', offset: 54551, length: 7, id: KR1c0041_WYG_009-bkkvprob1, source: parens, bucket: body, code: expected-close, message: 'expected '')'' after ''('' at offset 54551, got ''('' at offset 54558'}
   - {type: punctuation, offset: 54554, content: /, id: KR1c0041_WYG_009-bkkpn4793}
   - {type: punctuation, offset: 54557, content: ), id: KR1c0041_WYG_009-bkkpn4794}
   - {type: 'kr:newline', offset: 54557, content: '
@@ -15134,4 +15135,4 @@ markers:
 
       ', id: KR1c0041_WYG_009-bkkp1}
   back: []
-hash: sha256:3014024c26ce9ae6061ea3e3ef839b0da290158a225a5e3e504758c7a0723ae8
+hash: sha256:5b75068f07eaa2cb65048830045d333dd83bc167faf267f635d9437dcdb5895e
